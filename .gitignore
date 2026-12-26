@@ -1,0 +1,5 @@
+*.xdb
+*.key
+*.pem
+*.p12
+*.pfx
