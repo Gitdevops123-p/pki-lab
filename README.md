@@ -2,7 +2,7 @@
 
 A three-tier PKI built in a VMware lab to serve a website over HTTPS.
 
-![Chain of trust](images/chain-of-trust.png)
+
 
 ## Setup
 | Component | Details |
@@ -18,7 +18,6 @@ A three-tier PKI built in a VMware lab to serve a website over HTTPS.
 | subca | Subordinate CA | 11/20/2036 |
 | www.lab.local | Server certificate | 11/29/2027 |
 
-![XCA hierarchy](images/xca-hierarchy.jpg)
 
 ## Steps
 1. Created the root CA in XCA.
@@ -27,8 +26,7 @@ A three-tier PKI built in a VMware lab to serve a website over HTTPS.
 4. Configured HTTPS on Apache with the server certificate.
 5. Imported the root CA certificate on the Windows 10 client.
 
-## Result
-![Certificate seen in the browser](images/browser-certificate.jpg)
+
 
 ## What I learned
 - How a chain of trust works.
